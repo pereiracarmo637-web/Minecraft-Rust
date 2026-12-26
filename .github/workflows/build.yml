@@ -1,14 +1,6 @@
 name: Jogo
 on: [push, workflow_dispatch]
 jobs:
-  exe:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: tar -xf blocovivo.zip
-      - run: cargo build --release
-      - uses: actions/upload-artifact@v4
-        with: { name: blocovivo-exe, path: target/release/blocovivo.exe }
   apk:
     runs-on: ubuntu-latest
     steps:
